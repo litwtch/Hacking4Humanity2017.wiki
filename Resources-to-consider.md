@@ -7,3 +7,5 @@ Google APIs:
 - Google Places API: https://developers.google.com/places/
 
 Flask Web Framework: http://flask.pocoo.org/
+
+Donation page for various shelters: http://www.communitythriftsf.org/
